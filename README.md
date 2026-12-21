@@ -58,7 +58,7 @@ My projects span **AI-powered student tools, viva examinations, cybersecurity, d
       <h3>🗣️ Viva AI — AI Viva Examination</h3>
       <p>Oral-exam platform with syllabus-based question generation, speech and text answers, AI evaluation with faculty review, live exam workflows, and computer-vision proctoring.</p>
       <p><strong>Built with:</strong> React · Supabase · LLMs · Computer vision · Real-time events</p>
-      <a href="https://viva-ai-proctor.lovable.app/">🌐 Live app</a> · <a href="https://github.com/sauravgaur2006/aem-viva-coach">Earlier public codebase</a>
+      <a href="https://viva-ai-proctor.lovable.app/">🌐 Live app</a>
     </td>
   </tr>
   <tr>
