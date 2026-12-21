@@ -9,7 +9,7 @@ I build web and AI projects across **education, security, and energy**. This pro
 | Project | What it is | Links |
 | --- | --- | --- |
 | **EduLink** | Education project | [Live app](https://edulink-connect.vercel.app/) |
-| **Viva AI** | AI-powered oral exams with syllabus-based question generation, spoken answers, AI evaluation, and live proctoring | [GitHub repo](https://github.com/sauravgaur2006/aem-viva-coach) |
+| **Viva AI** | AI-powered oral exams with syllabus-based question generation, spoken answers, AI evaluation, and live proctoring | [Live app](https://viva-ai-proctor.lovable.app/) · [Earlier public repo](https://github.com/sauravgaur2006/aem-viva-coach) |
 | **NexusGuard** | Cyber-deception and threat-monitoring SOC platform | [Repository](https://github.com/sarveshhk51/NexusGuard) · [Main console](https://nexusguard-main.vercel.app) · [Employee console](https://nexus-guard-emp.vercel.app) · [Attack console](https://nexus-guard-attack-console.vercel.app) |
 | **GridGuardian** | Explainable short-term power-outage risk forecasting with weather context | [Repository](https://github.com/gandharvsaptashwa2007-hue/GridGuardian) · [Live app](https://grid-guardian-lake.vercel.app) |
 | **Portfolio** | My portfolio and project overview | [Visit](https://saurav-gaur-portfolio-01.vercel.app) · [Source](https://github.com/sauravgaur2006/saurav-gaur-portfolio) |
@@ -19,7 +19,7 @@ I build web and AI projects across **education, security, and energy**. This pro
 
 A quick index of my public repositories:
 
-- [aem-viva-coach](https://github.com/sauravgaur2006/aem-viva-coach) — Viva AI
+- [aem-viva-coach](https://github.com/sauravgaur2006/aem-viva-coach) — earlier Viva AI codebase
 - [saurav-gaur-portfolio](https://github.com/sauravgaur2006/saurav-gaur-portfolio) — portfolio source
 - [aura-project](https://github.com/sauravgaur2006/aura-project) — Aura / ScholarOS
 - [vishwaconclave-hub](https://github.com/sauravgaur2006/vishwaconclave-hub)
