@@ -81,7 +81,8 @@ My projects span **AI-powered student tools, viva examinations, cybersecurity, d
     </td>
     <td width="50%" valign="top">
       <h3>🌱 Verdantix — Fertiliser Recommendation</h3>
-      <p>An agriculture-focused system for recommending fertiliser. Public demo and source links are not available yet.</p>
+      <p>Fertiliser recommendation system. Contributor to the project, created by Arsh Sarakwas.</p>
+      <p><a href="https://github.com/arshsarakwas-oss/Fertilizer-Recommendation-System">GitHub repository</a></p>
     </td>
   </tr>
   <tr>
@@ -115,6 +116,7 @@ My projects span **AI-powered student tools, viva examinations, cybersecurity, d
 
 ## 🤝 Contributions
 
+- [Fertilizer Recommendation System](https://github.com/arshsarakwas-oss/Fertilizer-Recommendation-System) — Verdantix; contributor (author: Arsh Sarakwas)
 - [NexusGuard](https://github.com/sarveshhk51/NexusGuard) — [pull request](https://github.com/sarveshhk51/NexusGuard/pull/1)
 - [GridGuardian](https://github.com/gandharvsaptashwa2007-hue/GridGuardian)
 - [DBMS_CP](https://github.com/sauravgaur2006/DBMS_CP) — [pull request](https://github.com/sauravgaur2006/DBMS_CP/pull/2)
